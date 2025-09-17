@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        {% block title %}
+        Home Page
+        {% endblock %}
+
+    </title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+     integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+    </head>
+
+<body>
+
+    {% include "partials/nav.html" %}
+
+    {% block content %}
+    
+<div class="container my-5">
+
+  <!-- Hero Section -->
+  <div class="text-center mb-5">
+    <h1 class="fw-bold text-primary">NGO Inventory Management System</h1>
+    <p class="lead">Track donations, supplies, and distribution with ease.</p>
+  </div>
+
+  <!-- Cards Section -->
+  <div class="row g-4">
+
+    <!-- Donations -->
+    <div class="col-md-4">
+      <div class="card shadow-lg border-0 h-100">
+        <div class="card-body text-center">
+          <h5 class="card-title text-success">Donations</h5>
+          <p class="card-text">Manage donated items, donors, and availability of goods.</p>
+          <a href="#" class="btn btn-success">View Donations</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Supplies -->
+    <div class="col-md-4">
+      <div class="card shadow-lg border-0 h-100">
+        <div class="card-body text-center">
+          <h5 class="card-title text-info">Supplies</h5>
+          <p class="card-text">Track food, clothes, medicine, and other essential supplies.</p>
+          <a href="#" class="btn btn-info">Manage Supplies</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Distribution -->
+    <div class="col-md-4">
+      <div class="card shadow-lg border-0 h-100">
+        <div class="card-body text-center">
+          <h5 class="card-title text-warning">Distribution</h5>
+          <p class="card-text">Record and monitor supply distribution to communities.</p>
+          <a href="#" class="btn btn-warning">Track Distribution</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Second Row -->
+  <div class="row g-4 mt-4">
+
+    <!-- Volunteers -->
+    <div class="col-md-6">
+      <div class="card shadow-lg border-0 h-100">
+        <div class="card-body text-center">
+          <h5 class="card-title text-primary">Volunteers</h5>
+          <p class="card-text">Keep records of volunteers, their roles, and assignments.</p>
+          <a href="#" class="btn btn-primary">Manage Volunteers</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Reports -->
+    <div class="col-md-6">
+      <div class="card shadow-lg border-0 h-100">
+        <div class="card-body text-center">
+          <h5 class="card-title text-danger">Reports</h5>
+          <p class="card-text">Generate detailed reports on donations, supplies, and distribution.</p>
+          <a href="#" class="btn btn-danger">View Reports</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+    {% endblock %}
+
+{% block footer %}
+
+  <footer id="footer" class="footer accent-background" style="margin-top:100px;">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-5 col-md-12 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <span class="sitename">Impact</span>
+          </a>
+          <p>Cras fermentum odio eu feugiat lide par naso tierra. Justo eget nada terra videa magna derita valies darta donna mare fermentum iaculis eu non diam phasellus.</p>
+          <div class="social-links d-flex mt-4">
+            <a href=""><i class="bi bi-twitter-x"></i></a>
+            <a href=""><i class="bi bi-facebook"></i></a>
+            <a href=""><i class="bi bi-instagram"></i></a>
+            <a href=""><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-6 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About us</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Terms of service</a></li>
+            <li><a href="#">Privacy policy</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-6 footer-links">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="#">Web Design</a></li>
+            <li><a href="#">Web Development</a></li>
+            <li><a href="#">Product Management</a></li>
+            <li><a href="#">Marketing</a></li>
+            <li><a href="#">Graphic Design</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-12 footer-contact text-center text-md-start">
+          <h4>Contact Us</h4>
+          <p>A108 Adam Street</p>
+          <p>New York, NY 535022</p>
+          <p>United States</p>
+          <p class="mt-4"><strong>Phone:</strong> <span>+1 5589 55488 55</span></p>
+          <p><strong>Email:</strong> <span>info@example.com</span></p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>Copyright</span> <strong class="px-1 sitename">Impact</strong> <span>All Rights Reserved</span></p>
+      <div class="credits">
+        <!-- All the links in the footer should remain intact. -->
+        <!-- You can delete the links only if you've purchased the pro version. -->
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+      </div>
+    </div>
+
+  </footer>
+
+{% endblock %}
+    
+</body>
+
+</html>
